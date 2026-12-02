@@ -50,6 +50,4 @@ int main(int argc, char* argv[]) {
         std::cout << "Подключился клиент: " << sock.peer_address() << "\n";
         std::cout.flush();
     }
-
-    return 0;
 }

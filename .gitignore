@@ -1,6 +1,5 @@
-# папка сборки CMake
 build/
-CMakeUserPresets.json
+*.json
 *.exe
 *.dll
 *.a

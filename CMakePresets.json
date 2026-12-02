@@ -1,0 +1,41 @@
+{
+    "version": 3,
+    "cmakeMinimumRequired": {
+        "major": 3,
+        "minor": 24,
+        "patch": 0
+    },
+    "configurePresets": [
+        {
+            "name": "tdm-gcc-debug",
+            "displayName": "TDM-GCC 10.3 Debug",
+            "generator": "MinGW Makefiles",
+            "binaryDir": "${sourceDir}/build/tdm-gcc-debug",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_C_COMPILER": "C:/TDM-GCC-64/bin/gcc.exe",
+                "CMAKE_CXX_COMPILER": "C:/TDM-GCC-64/bin/g++.exe",
+                "CMAKE_MAKE_PROGRAM": "C:/TDM-GCC-64/bin/mingw32-make.exe"
+            }
+        },
+        {
+            "name": "tdm-gcc-release",
+            "displayName": "TDM-GCC 10.3 Release",
+            "inherits": "tdm-gcc-debug",
+            "binaryDir": "${sourceDir}/build/tdm-gcc-release",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "tdm-gcc-debug",
+            "configurePreset": "tdm-gcc-debug"
+        },
+        {
+            "name": "tdm-gcc-release",
+            "configurePreset": "tdm-gcc-release"
+        }
+    ]
+}

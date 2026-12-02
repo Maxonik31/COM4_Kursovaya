@@ -1,0 +1,14 @@
+# папка сборки CMake
+build/
+CMakeUserPresets.json
+*.exe
+*.dll
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+*.md
+!README.md
+.vscode/
